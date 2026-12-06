@@ -1,0 +1,130 @@
+{
+  "purpose": "MEASURED_SENSOR_FORECAST_ONLY",
+  "channels": [
+    "T1",
+    "RH1",
+    "T2",
+    "T3"
+  ],
+  "history_minutes": 30,
+  "horizons_minutes": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175,
+    180,
+    185,
+    190,
+    195,
+    200,
+    205,
+    210,
+    215,
+    220,
+    225,
+    230,
+    235,
+    240,
+    245,
+    250,
+    255,
+    260,
+    265,
+    270,
+    275,
+    280,
+    285,
+    290,
+    295,
+    300
+  ],
+  "grid_seconds": 60,
+  "max_observation_age_seconds": 30,
+  "split": {
+    "timezone": "Asia/Seoul",
+    "intervals_kst": {
+      "train": [
+        "2026-10-20T00:00:00+09:00",
+        "2026-11-18T19:00:00+09:00"
+      ],
+      "validation": [
+        "2026-11-19T00:00:00+09:00",
+        "2026-11-25T19:00:00+09:00"
+      ],
+      "test": [
+        "2026-11-26T00:00:00+09:00",
+        "2026-11-28T01:28:01.824375+09:00"
+      ]
+    },
+    "interval_type": "half-open; 5h embargo after training and validation",
+    "sequential_update": "label_available_at = max(full horizon end, latest receipt over all 301 required minute-grid points and channels)"
+  },
+  "limitations": [
+    "Minute-grid checks do not prove continuous freshness between grid points.",
+    "Overlapping windows are not independent events.",
+    "Misting and surface dryness outcomes are not available."
+  ],
+  "forecast_origin_windows": {
+    "train": {
+      "windows": 19635,
+      "first_origin": "2026-11-04T17:03:00+09:00",
+      "last_origin": "2026-11-18T13:59:00+09:00",
+      "excluded": {
+        "missing_history": 1671,
+        "missing_intermediate_minute": 300
+      }
+    },
+    "validation": {
+      "windows": 9120,
+      "first_origin": "2026-11-19T00:30:00+09:00",
+      "last_origin": "2026-11-25T13:59:00+09:00",
+      "excluded": {
+        "source_before_split": 1,
+        "missing_intermediate_minute": 300,
+        "missing_history": 30
+      }
+    },
+    "test": {
+      "windows": 2308,
+      "first_origin": "2026-11-26T00:30:00+09:00",
+      "last_origin": "2026-11-27T20:27:00+09:00",
+      "excluded": {
+        "source_before_split": 1,
+        "missing_intermediate_minute": 300,
+        "missing_history": 30
+      }
+    }
+  },
+  "note": "2,308 test forecast windows; this differs from the separate 2,403-origin drop-detection comparison. Overlapping windows are not independent biological observations."
+}

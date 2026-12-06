@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-28",
+  "timezone": "Asia/Seoul",
+  "enclosure_alias": "CAGE-002",
+  "events": [
+    {
+      "reported_time_kst": "2026-11-28T05:31+09:00",
+      "time_precision": "minute; seconds not measured",
+      "method": "hand sprayer",
+      "presses": 5,
+      "water_volume_ml": null
+    },
+    {
+      "reported_time_kst": "2026-11-28T16:30+09:00",
+      "time_precision": "minute; seconds not measured",
+      "method": "hand sprayer",
+      "presses": 5,
+      "water_volume_ml": null
+    },
+    {
+      "reported_time_kst": "2026-11-28T19:25+09:00",
+      "time_precision": "minute; seconds not measured",
+      "method": "hand sprayer",
+      "presses": 5,
+      "water_volume_ml": null
+    }
+  ],
+  "distribution_note": "벽·천장·아래 등 여러 방향에 분무했다고 기록됨. 표면별 물 공급량은 미측정.",
+  "surface_note": "23:27 무렵 벽과 바닥재가 말라 보였다는 후속 관찰이 있으나 최초 건조 시각은 확인되지 않음.",
+  "scope": "Two analyzed episodes (05:31 and 19:25) are from one enclosure on one day; 16:30 is a preceding management event for the evening episode."
+}

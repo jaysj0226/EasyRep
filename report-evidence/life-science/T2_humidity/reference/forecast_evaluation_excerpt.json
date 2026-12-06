@@ -1,0 +1,40 @@
+{
+  "phase": "later_test_after_validation_selection",
+  "windows": 2308,
+  "same_windows_all_methods": true,
+  "results": {
+    "old": {
+      "trajectory_mae_pp": 2.5556588172912598,
+      "five_min_change_mae_pp": 0.3740660846233368,
+      "rh_240_mae_pp": 2.970958709716797,
+      "rh_300_mae_pp": 4.05383825302124,
+      "score": 3.303791046142578
+    },
+    "new": {
+      "trajectory_mae_pp": 1.698815107345581,
+      "five_min_change_mae_pp": 0.22134457528591156,
+      "rh_240_mae_pp": 2.2213962078094482,
+      "rh_300_mae_pp": 2.5296688079833984,
+      "score": 2.1415042877197266
+    },
+    "persistence": {
+      "trajectory_mae_pp": 1.7866495847702026,
+      "five_min_change_mae_pp": 0.21959201991558075,
+      "rh_240_mae_pp": 2.3423266410827637,
+      "rh_300_mae_pp": 2.6227643489837646,
+      "score": 2.2258336544036865
+    },
+    "trend": {
+      "trajectory_mae_pp": 1.955609116145258,
+      "five_min_change_mae_pp": 0.2227024370138907,
+      "rh_240_mae_pp": 2.5157938202857535,
+      "rh_300_mae_pp": 2.778460122931348,
+      "score": 2.4010139901730394
+    }
+  },
+  "limitations": [
+    "Overlapping windows are not independent cases.",
+    "No misting or surface-dryness labels."
+  ],
+  "reproduction_scope": "Reported evaluation output excerpt. Model weights, prediction arrays and full train/validation/test data are not included; metrics can be read and compared with table 5, not recomputed end to end from this package."
+}

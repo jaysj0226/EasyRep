@@ -1,0 +1,48 @@
+{
+  "origins": 2403,
+  "drop_definition": "RH decrease at least 1 percentage point over 5 minutes; experimental criterion, not a physiological danger threshold.",
+  "old_mlp": {
+    "threshold": 0.1,
+    "tp": 150,
+    "fp": 2106,
+    "fn": 2684,
+    "tn": 139240,
+    "precision": 0.06648936170212766,
+    "recall": 0.0529287226534933,
+    "f1": 0.05893909626719057,
+    "alarm_fraction": 0.015647107781939243,
+    "false_positive_fraction": 0.01489960805399516
+  },
+  "logistic": {
+    "threshold": 0.39071959257125854,
+    "tp": 1291,
+    "fp": 27838,
+    "fn": 1543,
+    "tn": 113508,
+    "precision": 0.04432009337773353,
+    "recall": 0.45553987297106563,
+    "f1": 0.0807809029190001,
+    "alarm_fraction": 0.2020321819947288,
+    "false_positive_fraction": 0.1969493300128762
+  },
+  "selection": {
+    "positive_weight": 20.0,
+    "decay": 0.001,
+    "validation": {
+      "threshold": 0.39071959257125854,
+      "tp": 1221,
+      "fp": 13796,
+      "fn": 3567,
+      "tn": 528616,
+      "precision": 0.0813078511020843,
+      "recall": 0.2550125313283208,
+      "f1": 0.12330219641504672,
+      "alarm_fraction": 0.027443347953216374,
+      "false_positive_fraction": 0.025434540533764004,
+      "epoch": 4
+    }
+  },
+  "test_previously_explored": true,
+  "warning": "same labels and origins; 60 independently linear sigmoid outputs; overlapping windows; exploratory",
+  "scope": "The 2,403-origin comparison is separate from the 2,308-window forecast-curve comparison. TP/FP/FN/TN permit recalculation of precision and recall, but models and prediction arrays are not included."
+}

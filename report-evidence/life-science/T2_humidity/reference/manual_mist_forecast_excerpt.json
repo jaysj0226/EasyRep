@@ -1,0 +1,38 @@
+{
+  "train_events": "05:31 complete to 10:30; 16:30 only to 18:54; 19:25 is held out",
+  "test_history": "18:55 to 19:24",
+  "test_outcome": "19:29 to 23:19, 47 x 5min",
+  "scope": "Two manual five-press events; per-horizon additive adapter to frozen 64-node sensor MLP, not a general action effect or RL plant; no wetness labels; same day overlapping conditions. Previously inspected test period: exploratory only. Physical 2-sec pump != five hand presses.",
+  "epochs": 2500,
+  "learning_rate": 0.2,
+  "input_only_action_models": "hand five presses within next 5 minutes; sensor-only models do not receive action",
+  "input_known_at_origin": "last 30 min sensor history and user-reported planned action assumption",
+  "training_target_max_kst": "2026-11-28T18:54:00+09:00",
+  "test_input_min_kst": "2026-11-28T18:55:00+09:00",
+  "training_max_overlap_minutes": 145,
+  "test_horizon_minutes": 235,
+  "actual_at_2h": 58.4900016784668,
+  "metrics": {
+    "old_sensor": {
+      "mae_pp": 11.36180305480957,
+      "after_2h": 50.242374420166016
+    },
+    "new_sensor": {
+      "mae_pp": 9.891547203063965,
+      "after_2h": 53.070274353027344
+    },
+    "one_event_hand5": {
+      "mae_pp": 11.176114082336426,
+      "after_2h": 74.13848876953125
+    },
+    "two_event_hand5": {
+      "mae_pp": 7.011924743652344,
+      "after_2h": 64.1689224243164
+    },
+    "persistence": {
+      "mae_pp": 9.922128677368164,
+      "after_2h": 53.119998931884766
+    }
+  },
+  "reproduction_scope": "Condition and result excerpt only; training and prediction arrays are not included. The same-day previously examined comparison is exploratory."
+}

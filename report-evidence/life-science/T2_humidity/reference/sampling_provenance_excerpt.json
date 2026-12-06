@@ -1,0 +1,57 @@
+{
+  "morning": {
+    "selection": "CAGE-002; sampled_at in 2026-11-28 Asia/Seoul; raw observed values, no resampling/interpolation in raw CSV",
+    "rows": 11735,
+    "first_sample_kst": "2026-11-28T00:00:00+09:00",
+    "last_sample_kst": "2026-11-28T16:29:31+09:00",
+    "units": {
+      "T1": "degC",
+      "RH1": "%RH",
+      "T2": "degC",
+      "T3": "degC"
+    },
+    "mapping": "T1 and RH1: same SHT31 module; T2 and T3: DS18B20 probes. One telemetry sampled_at applies to all four channels; subchannel acquisition timing is not recorded.",
+    "sensor_locations": "Model documentation says SHT ceiling, DS diagonal corners; precise CAGE-002 positions and actual enclosure internal dimensions not field surveyed in records found.",
+    "invalid_rows_by_channel": {
+      "T1": 0,
+      "RH1": 0,
+      "T2": 0,
+      "T3": 0
+    },
+    "duplicate_timestamps": 0,
+    "conflicting_timestamps": 0,
+    "sample_interval_seconds": {
+      "min": 5.0,
+      "median": 5.0,
+      "max": 6.0,
+      "counts": {
+        "5.0": 11033,
+        "6.0": 701
+      }
+    },
+    "receipt_latency_seconds": {
+      "min": 0.036491,
+      "median": 0.555835,
+      "max": 1.120864
+    }
+  },
+  "evening": {
+    "scope": "as-of sensor replay; actions do not alter recorded observations",
+    "start_kst": "2026-11-28T18:55:00+09:00",
+    "end_kst": "2026-11-28T23:19:00+09:00",
+    "channels": [
+      "T1",
+      "RH1",
+      "T2",
+      "T3"
+    ],
+    "max_sample_age_seconds": 18.0,
+    "n_records": 265,
+    "time_step_seconds": 60,
+    "all_values_finite": true,
+    "duplicates": 0,
+    "source_raw_available_locally": false,
+    "limitation": "This is a preserved as-of minute grid derived from a verified raw snapshot. Per-row acquisition and receipt timestamps are not retained. Provenance asserts all values were measured and received by grid time, no older than 30 seconds; observed max sample age18s. Do not call this a raw 5-second series or minute median. T1/RH1 share SHT31 hardware, but within-row timestamps cannot be re-verified without original raw file. Source extraction code validates snapshot SHA256, completeness, timestamps, finite values, and constant revision segment."
+  },
+  "excerpt_limits": "Raw excerpt omits receipt timestamps, identifiers, quality flags and revision metadata. It supports arithmetic and minute-median checks, but cannot independently reproduce the original measured-and-received-by-grid-time selection. Retained 1-minute inputs are used for report tables 3 and 4."
+}
