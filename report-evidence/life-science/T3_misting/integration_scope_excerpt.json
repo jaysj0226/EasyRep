@@ -1,0 +1,11 @@
+{
+  "scope": "ACTUAL_PI_ACTUAL_CUDA_VIRTUAL_SENSORS_AND_PUMP",
+  "minutes_simulated": 120,
+  "forecast_validation": "not_scored: selected conditional plan is preserved, but later replanning changes future actions",
+  "physical_hardware_tested": false,
+  "production_database_written": false,
+  "mqtt_published": false,
+  "saas_data_sent": false,
+  "field_validated": false,
+  "hardware_execution_allowed": false
+}

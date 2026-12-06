@@ -1,0 +1,323 @@
+{
+  "scope": "SYNTHETIC_CONDITIONAL_HELD_OUT_EVALUATION_CPU",
+  "exit_code": 0,
+  "weights_and_training_report_unchanged": true,
+  "results": {
+    "forecast_test": [
+      {
+        "sensors": 3,
+        "horizons": {
+          "5": {
+            "mae": {
+              "air_C": 0.0429,
+              "humidity_pct": 0.2961,
+              "surface_hot_C": 0.0653,
+              "surface_cool_C": 0.0523
+            },
+            "rmse": {
+              "air_C": 0.0536,
+              "humidity_pct": 0.3702,
+              "surface_hot_C": 0.0818,
+              "surface_cool_C": 0.0652
+            }
+          },
+          "10": {
+            "mae": {
+              "air_C": 0.0501,
+              "humidity_pct": 0.3538,
+              "surface_hot_C": 0.0773,
+              "surface_cool_C": 0.0591
+            },
+            "rmse": {
+              "air_C": 0.063,
+              "humidity_pct": 0.4489,
+              "surface_hot_C": 0.0969,
+              "surface_cool_C": 0.0737
+            }
+          },
+          "30": {
+            "mae": {
+              "air_C": 0.0728,
+              "humidity_pct": 0.5834,
+              "surface_hot_C": 0.1167,
+              "surface_cool_C": 0.0743
+            },
+            "rmse": {
+              "air_C": 0.0923,
+              "humidity_pct": 0.7315,
+              "surface_hot_C": 0.1519,
+              "surface_cool_C": 0.0933
+            }
+          },
+          "60": {
+            "mae": {
+              "air_C": 0.1048,
+              "humidity_pct": 1.0235,
+              "surface_hot_C": 0.1647,
+              "surface_cool_C": 0.0964
+            },
+            "rmse": {
+              "air_C": 0.1419,
+              "humidity_pct": 1.3029,
+              "surface_hot_C": 0.2346,
+              "surface_cool_C": 0.127
+            }
+          }
+        },
+        "windows": 2352
+      },
+      {
+        "sensors": 2,
+        "horizons": {
+          "5": {
+            "mae": {
+              "air_C": 0.0438,
+              "humidity_pct": 0.2668,
+              "surface_hot_C": 0.0668,
+              "surface_cool_C": 0.0748
+            },
+            "rmse": {
+              "air_C": 0.0544,
+              "humidity_pct": 0.3359,
+              "surface_hot_C": 0.0833,
+              "surface_cool_C": 0.0934
+            }
+          },
+          "10": {
+            "mae": {
+              "air_C": 0.0492,
+              "humidity_pct": 0.3257,
+              "surface_hot_C": 0.0793,
+              "surface_cool_C": 0.0733
+            },
+            "rmse": {
+              "air_C": 0.0618,
+              "humidity_pct": 0.4108,
+              "surface_hot_C": 0.0988,
+              "surface_cool_C": 0.0924
+            }
+          },
+          "30": {
+            "mae": {
+              "air_C": 0.0734,
+              "humidity_pct": 0.5985,
+              "surface_hot_C": 0.119,
+              "surface_cool_C": 0.0777
+            },
+            "rmse": {
+              "air_C": 0.0937,
+              "humidity_pct": 0.741,
+              "surface_hot_C": 0.1554,
+              "surface_cool_C": 0.098
+            }
+          },
+          "60": {
+            "mae": {
+              "air_C": 0.1097,
+              "humidity_pct": 1.067,
+              "surface_hot_C": 0.1831,
+              "surface_cool_C": 0.0958
+            },
+            "rmse": {
+              "air_C": 0.1501,
+              "humidity_pct": 1.3666,
+              "surface_hot_C": 0.2587,
+              "surface_cool_C": 0.1266
+            }
+          }
+        },
+        "windows": 2352
+      },
+      {
+        "sensors": 1,
+        "horizons": {
+          "5": {
+            "mae": {
+              "air_C": 0.0477,
+              "humidity_pct": 0.2862,
+              "surface_hot_C": 0.2737,
+              "surface_cool_C": 0.1119
+            },
+            "rmse": {
+              "air_C": 0.0594,
+              "humidity_pct": 0.3623,
+              "surface_hot_C": 0.3717,
+              "surface_cool_C": 0.1425
+            }
+          },
+          "10": {
+            "mae": {
+              "air_C": 0.0563,
+              "humidity_pct": 0.3645,
+              "surface_hot_C": 0.2731,
+              "surface_cool_C": 0.1084
+            },
+            "rmse": {
+              "air_C": 0.0709,
+              "humidity_pct": 0.4571,
+              "surface_hot_C": 0.376,
+              "surface_cool_C": 0.1381
+            }
+          },
+          "30": {
+            "mae": {
+              "air_C": 0.092,
+              "humidity_pct": 0.6117,
+              "surface_hot_C": 0.2938,
+              "surface_cool_C": 0.1037
+            },
+            "rmse": {
+              "air_C": 0.1185,
+              "humidity_pct": 0.7649,
+              "surface_hot_C": 0.4128,
+              "surface_cool_C": 0.1308
+            }
+          },
+          "60": {
+            "mae": {
+              "air_C": 0.142,
+              "humidity_pct": 1.0904,
+              "surface_hot_C": 0.3358,
+              "surface_cool_C": 0.1269
+            },
+            "rmse": {
+              "air_C": 0.1916,
+              "humidity_pct": 1.4042,
+              "surface_hot_C": 0.477,
+              "surface_cool_C": 0.1633
+            }
+          }
+        },
+        "windows": 2352
+      }
+    ],
+    "closed_loop": [
+      {
+        "profile": "A",
+        "mode": "scheduled_proxy",
+        "metrics_mean": {
+          "humidity_out_minutes": 163.5,
+          "humidity_band_error_mean_pp": 1.4175,
+          "humidity_target_mae_pp": 4.9467,
+          "temperature_out_minutes": 15.6667,
+          "pulse_count": 36.0,
+          "pump_on_seconds": 108.0,
+          "water_ml_assumed": 86.4,
+          "pump_valve_Wh_assumed": 1.2
+        }
+      },
+      {
+        "profile": "A",
+        "mode": "threshold",
+        "metrics_mean": {
+          "humidity_out_minutes": 14.0,
+          "humidity_band_error_mean_pp": 0.0256,
+          "humidity_target_mae_pp": 3.4784,
+          "temperature_out_minutes": 13.5,
+          "pulse_count": 17.3333,
+          "pump_on_seconds": 52.0,
+          "water_ml_assumed": 41.6,
+          "pump_valve_Wh_assumed": 0.5778
+        }
+      },
+      {
+        "profile": "A",
+        "mode": "predictive",
+        "metrics_mean": {
+          "humidity_out_minutes": 3.3333,
+          "humidity_band_error_mean_pp": 0.0206,
+          "humidity_target_mae_pp": 0.4769,
+          "temperature_out_minutes": 17.0,
+          "pulse_count": 44.6667,
+          "pump_on_seconds": 81.3333,
+          "water_ml_assumed": 65.0667,
+          "pump_valve_Wh_assumed": 0.9037
+        }
+      },
+      {
+        "profile": "B",
+        "mode": "scheduled_proxy",
+        "metrics_mean": {
+          "humidity_out_minutes": 321.3333,
+          "humidity_band_error_mean_pp": 5.8714,
+          "humidity_target_mae_pp": 10.665,
+          "temperature_out_minutes": 15.6667,
+          "pulse_count": 36.0,
+          "pump_on_seconds": 108.0,
+          "water_ml_assumed": 86.4,
+          "pump_valve_Wh_assumed": 1.2
+        }
+      },
+      {
+        "profile": "B",
+        "mode": "threshold",
+        "metrics_mean": {
+          "humidity_out_minutes": 62.5,
+          "humidity_band_error_mean_pp": 0.2663,
+          "humidity_target_mae_pp": 4.5842,
+          "temperature_out_minutes": 21.8333,
+          "pulse_count": 54.3333,
+          "pump_on_seconds": 163.0,
+          "water_ml_assumed": 130.4,
+          "pump_valve_Wh_assumed": 1.8111
+        }
+      },
+      {
+        "profile": "B",
+        "mode": "predictive",
+        "metrics_mean": {
+          "humidity_out_minutes": 13.1667,
+          "humidity_band_error_mean_pp": 0.2303,
+          "humidity_target_mae_pp": 1.3716,
+          "temperature_out_minutes": 25.0,
+          "pulse_count": 69.5,
+          "pump_on_seconds": 202.5,
+          "water_ml_assumed": 162.0,
+          "pump_valve_Wh_assumed": 2.25
+        }
+      },
+      {
+        "profile": "C",
+        "mode": "scheduled_proxy",
+        "metrics_mean": {
+          "humidity_out_minutes": 360.0,
+          "humidity_band_error_mean_pp": 20.0155,
+          "humidity_target_mae_pp": 25.0156,
+          "temperature_out_minutes": 15.6667,
+          "pulse_count": 36.0,
+          "pump_on_seconds": 108.0,
+          "water_ml_assumed": 86.4,
+          "pump_valve_Wh_assumed": 1.2
+        }
+      },
+      {
+        "profile": "C",
+        "mode": "threshold",
+        "metrics_mean": {
+          "humidity_out_minutes": 156.8333,
+          "humidity_band_error_mean_pp": 0.9995,
+          "humidity_target_mae_pp": 5.7177,
+          "temperature_out_minutes": 35.6667,
+          "pulse_count": 91.3333,
+          "pump_on_seconds": 274.0,
+          "water_ml_assumed": 219.2,
+          "pump_valve_Wh_assumed": 3.0444
+        }
+      },
+      {
+        "profile": "C",
+        "mode": "predictive",
+        "metrics_mean": {
+          "humidity_out_minutes": 82.0,
+          "humidity_band_error_mean_pp": 0.9173,
+          "humidity_target_mae_pp": 4.3197,
+          "temperature_out_minutes": 40.5,
+          "pulse_count": 110.5,
+          "pump_on_seconds": 331.5,
+          "water_ml_assumed": 265.2,
+          "pump_valve_Wh_assumed": 3.6833
+        }
+      }
+    ]
+  }
+}

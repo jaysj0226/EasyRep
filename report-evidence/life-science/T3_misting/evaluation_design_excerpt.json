@@ -1,0 +1,17 @@
+{
+  "source_line_numbers": [
+    184,
+    268,
+    311,
+    323,
+    337
+  ],
+  "source_lines": [
+    "                        'test_episode_seeds': [2000,2011], 'closed_loop_seeds': [3000,3005]},",
+    "def run_case(model, mode, profile, seed, cfg, minutes=360):",
+    "        x, y = dataset(range(2000,2012), cfg, n)",
+    "        for seed in range(3000,3006):",
+    "              'runs':runs, 'traces':traces, 'minutes_per_run':360, 'repeats':6,"
+  ],
+  "description": "Synthetic forecast and closed-loop evaluation; seeds 3000–3005, six runs, 360 minutes each. The source excerpts specify the design but this package does not reproduce training or controller execution."
+}
