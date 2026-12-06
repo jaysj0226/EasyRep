@@ -1,0 +1,58 @@
+[
+  {
+    "file": "T1_temperature/experiment_spec.json",
+    "source_basename": "experiment_spec.json",
+    "source_sha256": "19900b32f713c639e74e0307d36fd0a70bdd8ebb0c4376fb303164b46bd150be",
+    "scope": "Original JSON values, UTF-8 serialization only.",
+    "sha256": "f42f8b1c9e869ba66f562a8e2efaea04630a54aabefcf5c17f7b5103929500e0"
+  },
+  {
+    "file": "T1_temperature/layout.json",
+    "source_basename": "layout.json",
+    "source_sha256": "4e44b36016a4feb0a3c0e915e13e319292c1bd82e7ec0671b970e155a8b3fddf",
+    "scope": "Original JSON values. Geometry and exact sensor positions are assumed, not a surveyed enclosure.",
+    "sha256": "68c173db1d012837aa10514e51891a91b868dce4d69a6bdd347a2d890f7fe9e2"
+  },
+  {
+    "file": "T1_temperature/metrics.json",
+    "source_basename": "metrics.json",
+    "source_sha256": "929d0fab57d064284e83a08903041b0d7ce77ced8b711fdcc895df765270cc67",
+    "scope": "Original JSON values including all seed-level values.",
+    "sha256": "ed299f3ae7f19fbe48a34a06258f451a759a364c5f8220b17b0d0f2e01a5b949"
+  },
+  {
+    "file": "T1_temperature/dimensions_note.json",
+    "source_basename": "20x20x30-design.md",
+    "source_sha256": "da67dd95432545f79ae517f7fe34944adb755ec8faeb2b79e2ca9469606a6c77",
+    "scope": "Only enclosure dimension and engineering assumption statements; purchasing and cost sections excluded.",
+    "sha256": "301380be7fdf4979ff518c86cc66b427d524c440b8f70d055332c1621ab71115"
+  },
+  {
+    "file": "T3_misting/simulation_config_excerpt.json",
+    "source_basename": "simulation_config.json",
+    "source_sha256": "1d8666c0589904f960350fa37a03d400c7386b4738bae43169b65f68e62041be",
+    "scope": "Original values except hardware_reference removed because it concerns purchasing sources, not this report analysis.",
+    "sha256": "8a1475dfb667bc6eb2716ed88fedbc4abe8317a12e684e6e42d5bb05807b4cce"
+  },
+  {
+    "file": "T3_misting/evaluation_results.json",
+    "source_basename": "software-r15-20261005-model-evaluation.json",
+    "source_sha256": "252ba87c84ae58c1ae228879a5b36ba41feda368349502e8f0928fccba789f45",
+    "scope": "First JSON object in output: numeric forecast and closed-loop results, plus evaluation scope. Trailing software-check output omitted. No new model fitting or rerun.",
+    "sha256": "218b8b9ff1571a8cc2ca33a5061dbb673589bf35cbb3fa7e96ac1932d076a031"
+  },
+  {
+    "file": "T3_misting/integration_scope_excerpt.json",
+    "source_basename": "software-r15-20261007-integration.json",
+    "source_sha256": "5f9db5a36cb270d30ab6f6d976e4cf6c4d270050cc5a300a63239b32454cc081",
+    "scope": "Only scope flags retained. Runtime identifiers, operational state and deployment records excluded.",
+    "sha256": "25228616dc9e795f8f9da15a30164e6196c8ce43e0a157ee882e3ac03af2d449"
+  },
+  {
+    "file": "T3_misting/evaluation_design_excerpt.json",
+    "source_basename": "predictive_misting.py",
+    "source_sha256": "9c97f1a7f36c361d8ec38aec04518be81f6ab289e195eb768a0949bac1773074",
+    "scope": "Relevant code lines only; not a standalone implementation.",
+    "sha256": "d0e0b9ad939d3ba9aff897bd1d6f8a97fde8950069eaea54ef4e3f4ec0ba2af7"
+  }
+]
