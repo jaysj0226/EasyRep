@@ -1,0 +1,43 @@
+{
+  "dimensions_m": [
+    0.2,
+    0.2,
+    0.3
+  ],
+  "volume_litres": 12,
+  "confirmed": [
+    "DS18B20 at diagonal corners ㄱ and ㄷ",
+    "SHT at ceiling measuring upper air",
+    "20x20x30 cm interpreted internal dimensions; transparent walls and opaque floor"
+  ],
+  "assumed": [
+    "corner labels ㄱ front-left, ㄴ front-right, ㄷ back-right, ㄹ back-left",
+    "DS heads 2 cm from both walls, 8 cm above floor",
+    "SHT centred horizontally, 2 cm below ceiling",
+    "closed no-fan model; actual openings and fan state unknown"
+  ],
+  "sensor_xyz_m": [
+    [
+      0.02,
+      0.02,
+      0.08
+    ],
+    [
+      0.18,
+      0.18,
+      0.08
+    ],
+    [
+      0.1,
+      0.1,
+      0.28
+    ]
+  ],
+  "sensor_labels": [
+    "DS18B20 ㄱ",
+    "DS18B20 ㄷ",
+    "SHT 천장"
+  ],
+  "sensor_convex_hull_volume_litres": 0,
+  "origin": "Inner front-left-bottom, x right, y back, z up; exact coordinates assumed, not surveyed"
+}

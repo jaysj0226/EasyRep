@@ -1,0 +1,182 @@
+{
+  "status": "FROZEN BEFORE TRUTH GENERATION AND SCORING",
+  "synthetic_only": true,
+  "method": "finite-volume first-order upwind advection + central diffusion + floor heat flux + Robin wall heat exchange",
+  "not_full_cfd": true,
+  "velocity_prescribed_not_buoyancy_solution": true,
+  "cases": [
+    {
+      "id": "similar_flow",
+      "title": "흐름 가정이 비슷한 경우"
+    },
+    {
+      "id": "reversed_flow",
+      "title": "실제 모의 흐름이 반대인 경우"
+    },
+    {
+      "id": "unmodeled_heat",
+      "title": "등록하지 않은 국소 열원"
+    }
+  ],
+  "model_config": {
+    "physics": {
+      "flow_speed_mps": 0.004,
+      "cross_fraction": 0.25,
+      "diffusivity_m2_s": 2.2e-05,
+      "wall_h_w_m2k": 1.5,
+      "rho_cp_j_m3k": 1200.0,
+      "ambient_c": 25.0,
+      "initial_c": 25.0,
+      "dt_s": 0.2,
+      "floor_sources": [
+        {
+          "xy_m": [
+            0.05,
+            0.1
+          ],
+          "sigma_m": [
+            0.04,
+            0.06
+          ],
+          "peak_w_m2": 60.0
+        }
+      ]
+    },
+    "grid_m": 0.02,
+    "duration_s": 300,
+    "sample_period_s": 1,
+    "assimilation": {
+      "gain": 0.35,
+      "length_m": 0.06,
+      "regularization": 0.05
+    },
+    "sensor_xyz_m": [
+      [
+        0.02,
+        0.02,
+        0.08
+      ],
+      [
+        0.18,
+        0.18,
+        0.08
+      ],
+      [
+        0.1,
+        0.1,
+        0.28
+      ]
+    ],
+    "noise_sigma_c": 0.1,
+    "fixed_bias_sigma_c": 0.15,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "video_seed": 0
+  },
+  "truth_grid_m": 0.01,
+  "truth_dt_s": 0.1,
+  "model_grid_m": 0.02,
+  "model_dt_s": 0.2,
+  "rendering": {
+    "fps": 10,
+    "frames_per_case": 40,
+    "duration_s": 12,
+    "physical_times_s": [
+      60,
+      66,
+      72,
+      78,
+      84,
+      90,
+      96,
+      102,
+      108,
+      114,
+      120,
+      126,
+      132,
+      138,
+      144,
+      150,
+      156,
+      162,
+      168,
+      174,
+      180,
+      186,
+      192,
+      198,
+      204,
+      210,
+      216,
+      222,
+      228,
+      234,
+      240,
+      246,
+      252,
+      258,
+      264,
+      270,
+      276,
+      282,
+      288,
+      294
+    ],
+    "physical_speedup": 60,
+    "temperature_range_c": [
+      24,
+      40
+    ]
+  },
+  "evaluation": {
+    "times_s": [
+      60,
+      120,
+      180,
+      240,
+      294
+    ],
+    "full_volume_litres": 12,
+    "grid_xyz": [
+      20,
+      20,
+      30
+    ],
+    "hot_threshold_c": 31,
+    "near_sensor_exclusion_radius_m": 0.001,
+    "aggregation": "5 time means per seed, mean and sample std over 10 seeds"
+  },
+  "comparison": "Same sensor coordinates/readings/noise. IDW2 uses positions and current readings. Physics adds assumed flow, heat and wall conditions, prior history.",
+  "no_parameter_fitting_to_truth": true,
+  "shared_solver_limit": "Fine and coarse grids share numerical scheme; mismatch cases reduce but do not eliminate synthetic-model bias.",
+  "omissions": [
+    "momentum and buoyancy solution",
+    "measured fan/ventilation",
+    "actual sensor response lag and device-specific errors",
+    "wall solid conduction/radiation",
+    "humidity coupling",
+    "animal motion and obstructions",
+    "real camera data"
+  ],
+  "sources": [
+    {
+      "title": "COMSOL heat transfer: advection, conduction, boundary conditions",
+      "url": "https://doc.comsol.com/6.3/doc/com.comsol.help.mfl/mfl_ug_modeling.05.15.html"
+    },
+    {
+      "title": "Vaisala: representative airflow and reference probe validation",
+      "url": "https://www.vaisala.com/en/expert-article/how-install-duct-mounted-sensors-optimal-energy-efficiency-and-indoor-air-quality"
+    }
+  ]
+}
