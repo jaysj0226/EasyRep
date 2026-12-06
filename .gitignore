@@ -9,3 +9,22 @@ __pycache__/
 *.log
 *.pem
 *.key
+
+# Team source and local-only outputs
+# Secrets and local execution state
+!.env.example
+*.token
+.DS_Store
+.venv*/
+node_modules/
+# Model binaries and generated runtime data are managed separately.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.joblib
+*.pkl
+!.env.template
+dist-static/
