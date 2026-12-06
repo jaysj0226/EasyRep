@@ -1,0 +1,89 @@
+{
+  "scope": "Review candidate only; nothing has been published by this preparation step.",
+  "sources": [
+    {
+      "source_file_name": "CAGE002_20261128_morning_asof_1min_0500_1031_KST.csv",
+      "source_sha256": "11a71897062a02b885099e390881104fd903e87873f825fc7814ef7589236798",
+      "output": "data/morning_1min.csv",
+      "transformation": "Named columns only; original numeric strings and time values preserved; other columns omitted."
+    },
+    {
+      "source_file_name": "morning_derived.csv",
+      "source_sha256": "a2ff3cb4536fb718a1afd8df09ed6d8fc69904625c33d7dced7de0260c7aeb5a",
+      "output": "derived/morning_derived.csv",
+      "transformation": "Named columns only; original numeric strings and time values preserved; other columns omitted."
+    },
+    {
+      "source_file_name": "CAGE002_20261128_evening_asof_1min_1855_2319_KST.csv",
+      "source_sha256": "a887bf5f11c1a1bafebe940a131415371b7417843e333f9a81beaa1b8da6dfe4",
+      "output": "data/evening_1min.csv",
+      "transformation": "Named columns only; original numeric strings and time values preserved; other columns omitted."
+    },
+    {
+      "source_file_name": "evening_derived.csv",
+      "source_sha256": "4b239f33b21ac7b7c30ce46dc389efe5b836b2f1b9c10f941889fff7f5af4e82",
+      "output": "derived/evening_derived.csv",
+      "transformation": "Named columns only; original numeric strings and time values preserved; other columns omitted."
+    },
+    {
+      "source_file_name": "CAGE002_20261128_raw_paired_until_162931_KST.csv",
+      "source_sha256": "be137c16be75baec0b3b256e37d6df8fe159042aa5f4ba4e2f951e433fc4cbd1",
+      "output": "data/morning_raw_extract.csv",
+      "transformation": "Named columns only; original numeric strings and time values preserved; other columns omitted."
+    },
+    {
+      "source_file_name": "mist_event_original.md",
+      "source_sha256": "5235f51ad4669a6ceecf4ad5e778ae8d98b2430b16f14ce6d46a0b2c16977478",
+      "output": "reference/mist_events_excerpt.json",
+      "transformation": "Only reported mist times, press count, unmeasured quantities and scope extracted; operational storage details omitted."
+    },
+    {
+      "source_file_name": "late_mist_original.md",
+      "source_sha256": "83a98ac0c13842c592c1b8a495cefa81af063bd64796f338fc4ac4cf2fa876cb",
+      "output": "reference/mist_events_excerpt.json",
+      "transformation": "Only reported mist times, press count, unmeasured quantities and scope extracted; operational storage details omitted."
+    },
+    {
+      "source_file_name": "mist_analysis.json",
+      "source_sha256": "839b1fa62955e5c1415c927f44eea921a03041750d1c08dc6f292a2eede462e3",
+      "output": "reference/mist_analysis_excerpt.json",
+      "transformation": "Source filename/hash fields omitted; every numeric result preserved. Public input hashes are in SHA256SUMS.json."
+    },
+    {
+      "source_file_name": "CAGE002_20261128_extraction_audit.json",
+      "source_sha256": "25a719c9ef204184a3b88379c5a383b82cff7bb4de472ac1089bcbdcf28f86e3",
+      "output": "reference/sampling_provenance_excerpt.json",
+      "transformation": "Selected sampling conditions and audit summaries; original machine paths, message identifiers and operational revisions omitted."
+    },
+    {
+      "source_file_name": "CAGE002_20261128_evening_extraction_audit.json",
+      "source_sha256": "530e5de75734911eea0fec72e6d951f009a731d6bf2a6d8ee6d4d24d03b22cde",
+      "output": "reference/sampling_provenance_excerpt.json",
+      "transformation": "Selected sampling conditions and audit summaries; original machine paths, message identifiers and operational revisions omitted."
+    },
+    {
+      "source_file_name": "mlp_dataset_manifest_original.json",
+      "source_sha256": "1f3b05a7fd8f9b79c3978c59101d780453ba2b0ea582d111676d0708fcbe5996",
+      "output": "reference/forecast_design_excerpt.json",
+      "transformation": "Selected forecast design and CAGE-002 split counts only; source routing, other enclosure records and file identifiers omitted."
+    },
+    {
+      "source_file_name": "paired_report.json",
+      "source_sha256": "1075bef865e1ab700bc5e7f14c28e8beb7953f6fe6e815bfc749228851d7237e",
+      "output": "reference/forecast_evaluation_excerpt.json",
+      "transformation": "Only evaluation scope, counts, metrics and limitations; model and dataset identifiers omitted."
+    },
+    {
+      "source_file_name": "logistic_test.json",
+      "source_sha256": "be3a1e5df15ad44d97c6def63b4b242a18cb58b134d77807cf37c913ccbaa666",
+      "output": "reference/drop_detection_excerpt.json",
+      "transformation": "Counts and interval metrics for both methods, validation settings and limitations only; model filenames and hashes omitted."
+    },
+    {
+      "source_file_name": "two_event_training_report.json",
+      "source_sha256": "892a15629bccdc65752cfd36bbdab5ac30cbb057ab33c6fad13a16c308ff54ac",
+      "output": "reference/manual_mist_forecast_excerpt.json",
+      "transformation": "Training/test time limits, conditions and numeric results retained; computing hardware omitted."
+    }
+  ]
+}

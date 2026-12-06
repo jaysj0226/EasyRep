@@ -1,0 +1,81 @@
+{
+  "algorithm": "SHA-256",
+  "scope": "Every file in T2_humidity except this manifest itself.",
+  "files": [
+    {
+      "path": "data/evening_1min.csv",
+      "bytes": 13582,
+      "sha256": "0eb129d45873ac3e1f3c451297b4f5a495ccc1b5ca1f9d4cacf896a39aa0dd98"
+    },
+    {
+      "path": "data/morning_1min.csv",
+      "bytes": 17005,
+      "sha256": "01c3dc85f599e63679c86832df17c448d17a77355d7e0019485bfca576709e98"
+    },
+    {
+      "path": "data/morning_raw_extract.csv",
+      "bytes": 599983,
+      "sha256": "a7edd74ef566752322ab4032ad6e102fb7467ca8dfef67d90cbc2ff41653bcee"
+    },
+    {
+      "path": "derived/evening_derived.csv",
+      "bytes": 39429,
+      "sha256": "ddfe2b599742cc012f30a8ef598dad834c9f46ffcec944082c0a4d7372e4c2dd"
+    },
+    {
+      "path": "derived/morning_derived.csv",
+      "bytes": 49056,
+      "sha256": "67666e367dbd25ea8f66501f31f26cf8855548bc723880bd40ef3b3772be0853"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7938,
+      "sha256": "b6b0b66a6fc0bbab41748707a7a2f5ee5920b31875e91ff80297f3ca57016437"
+    },
+    {
+      "path": "reference/drop_detection_excerpt.json",
+      "bytes": 1639,
+      "sha256": "d74138fe48c6c4b53874c811b92220c097be4f29879ccb794f68a30b8a5620b1"
+    },
+    {
+      "path": "reference/forecast_design_excerpt.json",
+      "bytes": 2727,
+      "sha256": "f40a182fb974bb786b3908ced1ecc529d7d1f0e7cbbde6c115220b1385320928"
+    },
+    {
+      "path": "reference/forecast_evaluation_excerpt.json",
+      "bytes": 1494,
+      "sha256": "8741de2bc7826758e2d2c493cd081db68096119df3e2805349d62fac534f9cde"
+    },
+    {
+      "path": "reference/manual_mist_forecast_excerpt.json",
+      "bytes": 1668,
+      "sha256": "76d78b909e464d26113138ccd5032e66da7ca6c4eb50f63ec92931b7f6378dd6"
+    },
+    {
+      "path": "reference/mist_analysis_excerpt.json",
+      "bytes": 11427,
+      "sha256": "400e53b8f995d07056358912e126754c8b0ca25c6e1a718c4d01dc9293a092db"
+    },
+    {
+      "path": "reference/mist_events_excerpt.json",
+      "bytes": 1179,
+      "sha256": "7af975977afc3b5cde51a0ee55cea85ec86147d4998cc2d5a9f2f9695a046f9d"
+    },
+    {
+      "path": "reference/sampling_provenance_excerpt.json",
+      "bytes": 2564,
+      "sha256": "357cb80c40aaff0eca4c4d5d1283956cd63d4c9699dd70a6ea3ba3d1c91c8761"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "bytes": 5154,
+      "sha256": "1ea44df47e79187751085b05fea8a0a2537cd8827ab25f15f10053f46885a8ad"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 7024,
+      "sha256": "172d32a66c96026492882613c334efc8b6a6f6acd381191b32f5680e00864707"
+    }
+  ]
+}
